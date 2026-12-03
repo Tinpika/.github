@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <title>Tinpika</title>
+  <desc>A silver T with two orange ears on a midnight-blue rounded square.</desc>
+  <!-- Background: adjust fill or corner radius here. -->
+  <rect id="background" width="1000" height="1000" rx="225" fill="#07143F"/>
+  <!-- One ear, mirrored to keep the two sides symmetrical. -->
+  <g id="ears" fill="#FF8000">
+    <path id="left-ear" d="M 260,371 C 215,324 204,259 227,219 C 249,179 296,177 337,201 C 382,227 414,283 431,342 C 361,339 305,343 260,371 Z"/>
+    <use href="#left-ear" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#left-ear" transform="translate(1000 0) scale(-1 1)"/>
+  </g>
+  <!-- Main monogram: independent filled path with rounded transitions. -->
+  <path id="monogram" fill="#D3D4D8" d="M 200,505 C 207,429 264,373 339,373 H 661 C 736,373 793,429 800,505 Q 801,515 791,515 H 653 C 614,515 584,542 584,579 V 767 C 584,794 564,816 536,816 H 464 C 436,816 416,794 416,767 V 579 C 416,542 386,515 347,515 H 209 Q 199,515 200,505 Z"/>
+</svg>
